@@ -23,11 +23,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides an automation for the creation of alternate input methods for applications using Keycloak as IAM.    
+This extension provides an automation for the creation of alternate SQL-target methods for applications using Keycloak as IAM.    
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application include Keycloak XXXX, and you want to enable User Input Data Flow Security analyzer.
+When your JEE application include Keycloak open source identity and access management solution, and you want to enable User Input Data Flow Security analyzer.
 
 
 <a name="AIPcompatibility"></a>
@@ -80,25 +80,25 @@ around line 10 :
 in other circumstance , the following message could also be found :
 2018-06-07 15:12:52,755 DEBUG CastIL.Logger.LogWrapper DebugFormat **Adding document TOBE**    
 
-2) Check in **ApplicationExtensions.log** that the extension processed correctly (no error) and that a decent number of methods have been defined as input.      
+2) Check in **ApplicationExtensions.log** that the extension processed correctly (no error) and that a decent number of methods have been defined as SQL target.      
 
 Typical successful log snippet as follow:     
 
  2018-06-22 00:15:46,947 	INFO	MODULMSG ; Body	Running plugin com.castsoftware.labs.dataflow.for.apache.struts...    
  2018-06-22 00:15:46,947 	INFO	MODULMSG ; Body	CAST BLACKBOX BUILDER 1.0 (Jun 2018)    
  2018-06-22 00:15:47,276 	INFO	MODULMSG ; Body    	********************************************************************************    
- 2018-06-22 00:15:47,277 	INFO	MODULMSG ; Body	**Final summary : generated input blackboxes for 546 methods of 90 classes.**    
+ 2018-06-22 00:15:47,277 	INFO	MODULMSG ; Body	**Final summary : generated SQL target blackboxes for 546 methods of 90 classes.**    
  2018-06-22 00:15:47,277 	INFO	MODULMSG ; Body     	********************************************************************************    
 ...    
  2018-06-22 00:15:47,388 	INFO	MODULMSG ; Body	Done running plugin com.castsoftware.labs.dataflow.for.apache.struts.    
 
 
-Typical log with **no method defined as input**:   
+Typical log with **no method defined as SQL target**:   
 
  2018-06-22 13:21:55,200 	INFO	MODULMSG ; Body	Running plugin com.castsoftware.labs.dataflow.for.keycloak...    
  2018-06-22 13:21:55,201 	INFO	MODULMSG ; Body	CAST BLACKBOX BUILDER 1.0 (Jun 2018)    
  2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body    	********************************************************************************    
- 2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body	**Final summary : generated input blackboxes for 0 methods of 0 classes.**    
+ 2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body	**Final summary : generated SQL target blackboxes for 0 methods of 0 classes.**    
  2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body    	 ********************************************************************************    
 ...     
  2018-06-22 13:21:55,361 	INFO	MODULMSG ; Body	Done running plugin     com.castsoftware.labs.dataflow.for.keycloak.    
@@ -122,7 +122,7 @@ Flaw search will be enabled for JEE applications using Keycloak as IAM tool.
 <a name="rules"></a>
 ## List of quality rules
 
-none (this extension does not bring new QR, but it allow standard QRs computed by Dataflow to be accurate thanks to defined input methods).
+none (this extension does not bring new QR, but it allow standard QRs computed by Dataflow to be accurate thanks to defined sql target methods).
 
 
 <a name="KnownIssues"></a>
@@ -134,7 +134,7 @@ none
 # Limitations and potential enhancements
 
 - Only focus is generation Target SQL blackbox   
-- Presentation layer must be addressed separately    
+- Presentation layer must be addressed separately, if needed at all.    
 
 
 <a name="ReleaseNotes"></a>
