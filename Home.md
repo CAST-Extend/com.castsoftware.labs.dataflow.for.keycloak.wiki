@@ -27,7 +27,7 @@ This extension provides an automation for the creation of alternate input method
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses **JSF v1.x or 2.x** as presentation layer, and you want to enable User Input Data Flow Security analyzer.
+When your JEE application include Keycloak XXXX, and you want to enable User Input Data Flow Security analyzer.
 
 
 <a name="AIPcompatibility"></a>
@@ -70,12 +70,11 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named **alternate_input_for_JSF_XYZ** has been loaded correctly  
+1) Check that the custom blackbox named **alternate_sql_target_for_keycloak** has been loaded correctly  
 around line 10 :       
 2018-06-07 17:28:48,647 INFO  CastIL.Application **AddBlackbox Adding blackbox**  2018-06-22 22:38:17,983 INFO  SecurityAnalyzer.Processor LoadBlackboxesForApplication Load custom blackbox files     
-2018-06-22 22:38:17,987 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\8.3\blackboxes\alternate_input_for_JSF_XYZ.blackbox.xml      
-2018-06-22 22:38:17,997 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating alternate_input_for_JSF_XYZ**      
-2018-06-07 17:28:48,713 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Log.write([cast#lib]!!0)    
+2018-06-22 22:38:17,987 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\8.3\blackboxes\alternate_sql_target_for_keycloak.blackbox.xml      
+2018-06-22 22:38:17,997 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating alternate_sql_target_for_keycloak**      
 ...    
 
 in other circumstance , the following message could also be found :
